@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "appID": "gymlog",
+  "bundleID": "com.liyanagepvtltd.gymlog",
+  "revision": 1,
+  "enabled": false,
+  "validUntil": null,
+  "minimumSecondsBetweenFullscreen": 600,
+  "maximumFullscreenPerDay": 0,
+  "placements": {
+    "history": { "enabled": false, "format": "banner", "unitID": "" }
+  }
+}
