@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "appID": "plantcare",
+  "bundleID": "com.liyanagepvtltd.plantcare",
+  "revision": 1,
+  "enabled": false,
+  "validUntil": null,
+  "minimumSecondsBetweenFullscreen": 180,
+  "maximumFullscreenPerDay": 4,
+  "placements": {
+    "library": { "enabled": false, "format": "banner", "unitID": "" }
+  }
+}
