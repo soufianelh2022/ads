@@ -2,12 +2,16 @@
   "schemaVersion": 1,
   "appID": "plantcare",
   "bundleID": "com.liyanagepvtltd.plantcare",
-  "revision": 1,
+  "revision": 2,
   "enabled": false,
   "validUntil": null,
   "minimumSecondsBetweenFullscreen": 180,
   "maximumFullscreenPerDay": 4,
   "placements": {
-    "library": { "enabled": false, "format": "banner", "unitID": "" }
+    "library": { "enabled": false, "format": "banner", "unitID": "" },
+    "native": { "enabled": false, "format": "native", "unitID": "" },
+    "afterSave": { "enabled": false, "format": "interstitial", "unitID": "" },
+    "appOpen": { "enabled": false, "format": "appOpen", "unitID": "" },
+    "rewarded": { "enabled": false, "format": "rewarded", "unitID": "" }
   }
 }
