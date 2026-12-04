@@ -2,12 +2,16 @@
   "schemaVersion": 1,
   "appID": "carledger",
   "bundleID": "com.liyanagepvtltd.carledger",
-  "revision": 1,
+  "revision": 2,
   "enabled": false,
   "validUntil": null,
   "minimumSecondsBetweenFullscreen": 180,
   "maximumFullscreenPerDay": 0,
   "placements": {
-    "history": {"enabled": false, "format": "banner", "unitID": ""}
+    "history": {"enabled": false, "format": "banner", "unitID": ""},
+    "history_native": {"enabled": false, "format": "native", "unitID": ""},
+    "expense_complete": {"enabled": false, "format": "interstitial", "unitID": ""},
+    "ad_free_hour": {"enabled": false, "format": "rewarded", "unitID": ""},
+    "app_open": {"enabled": false, "format": "appOpen", "unitID": ""}
   }
 }
