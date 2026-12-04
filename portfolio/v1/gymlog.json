@@ -2,12 +2,16 @@
   "schemaVersion": 1,
   "appID": "gymlog",
   "bundleID": "com.liyanagepvtltd.gymlog",
-  "revision": 1,
+  "revision": 2,
   "enabled": false,
   "validUntil": null,
   "minimumSecondsBetweenFullscreen": 600,
   "maximumFullscreenPerDay": 0,
   "placements": {
-    "history": { "enabled": false, "format": "banner", "unitID": "" }
+    "history": { "enabled": false, "format": "banner", "unitID": "" },
+    "workoutsNative": { "enabled": false, "format": "native", "unitID": "" },
+    "returnFromEntry": { "enabled": false, "format": "interstitial", "unitID": "" },
+    "resume": { "enabled": false, "format": "appOpen", "unitID": "" },
+    "adFreeHour": { "enabled": false, "format": "rewarded", "unitID": "" }
   }
 }
