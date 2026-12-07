@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "appID": "pantry",
+  "bundleID": "com.liyanagepvtltd.pantry",
+  "revision": 1,
+  "enabled": false,
+  "validUntil": null,
+  "minimumSecondsBetweenFullscreen": 600,
+  "maximumFullscreenPerDay": 0,
+  "placements": {
+    "history": {
+      "enabled": false,
+      "format": "banner",
+      "unitID": ""
+    },
+    "workoutsNative": {
+      "enabled": false,
+      "format": "native",
+      "unitID": ""
+    },
+    "returnFromEntry": {
+      "enabled": false,
+      "format": "interstitial",
+      "unitID": ""
+    },
+    "resume": {
+      "enabled": false,
+      "format": "appOpen",
+      "unitID": ""
+    },
+    "adFreeHour": {
+      "enabled": false,
+      "format": "rewarded",
+      "unitID": ""
+    }
+  }
+}
