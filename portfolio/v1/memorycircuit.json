@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "appID": "memorycircuit",
+  "bundleID": "com.liyanagepvtltd.memorycircuit",
+  "revision": 2,
+  "enabled": false,
+  "validUntil": null,
+  "minimumSecondsBetweenFullscreen": 600,
+  "maximumFullscreenPerDay": 0,
+  "placements": {"home": {"enabled": false, "format": "banner", "unitID": ""}}
+}
