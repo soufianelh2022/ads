@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "appID": "readingjournal",
+  "bundleID": "com.liyanagepvtltd.readingjournal",
+  "revision": 2,
+  "enabled": false,
+  "validUntil": null,
+  "minimumSecondsBetweenFullscreen": 600,
+  "maximumFullscreenPerDay": 0,
+  "placements": {
+    "history": {
+      "enabled": false,
+      "format": "banner",
+      "unitID": ""
+    }
+  }
+}
