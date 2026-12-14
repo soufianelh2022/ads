@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "appID": "warrantynest",
+  "bundleID": "com.liyanagepvtltd.warrantynest",
+  "revision": 1,
+  "enabled": false,
+  "validUntil": null,
+  "minimumSecondsBetweenFullscreen": 600,
+  "maximumFullscreenPerDay": 0,
+  "placements": {
+    "history": {
+      "enabled": false,
+      "format": "banner",
+      "unitID": ""
+    }
+  }
+}
