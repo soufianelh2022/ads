@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "appID": "kitchenmeasure",
+  "bundleID": "com.liyanagepvtltd.kitchenmeasure",
+  "revision": 1,
+  "enabled": false,
+  "validUntil": null,
+  "minimumSecondsBetweenFullscreen": 600,
+  "maximumFullscreenPerDay": 3,
+  "placements": {
+    "history": {
+      "enabled": false,
+      "format": "banner",
+      "unitID": ""
+    }
+  }
+}
